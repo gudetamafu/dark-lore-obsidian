@@ -51,6 +51,14 @@ python build.py
 
 The theme's own code is under the MIT licence ([`LICENSE`](LICENSE)). The embedded fonts are under the SIL Open Font License 1.1 ([`OFL.txt`](OFL.txt)).
 
+## Also from the tavern
+
+- [Dark Lore Tavern](https://github.com/gudetamafu/dark-lore-claude-code), the tavern painted behind your conversation in Claude Code, in the Claude desktop app.
+- [Where Was I](https://github.com/gudetamafu/where-was-i), a plugin for Obsidian: open your vault and see where you left off and what's next.
+- [Review Adjudicator](https://github.com/gudetamafu/review-adjudicator), a method and a small script for ruling on an AI's review one finding at a time.
+
+How each was made is in the loft at [darklorebbs.com](https://www.darklorebbs.com/loft).
+
 ## Coffee
 
 Dark Lore is free. Coffee money, if you've a coin and the mood: [ko-fi.com/darklorebbs](https://ko-fi.com/darklorebbs).
